@@ -1,0 +1,14 @@
+C:\Users\Troy3\Documents\Projects\ArrayPractice\ArrayFile\bin\Debug\net9.0\ArrayFile.exe
+C:\Users\Troy3\Documents\Projects\ArrayPractice\ArrayFile\bin\Debug\net9.0\ArrayFile.deps.json
+C:\Users\Troy3\Documents\Projects\ArrayPractice\ArrayFile\bin\Debug\net9.0\ArrayFile.runtimeconfig.json
+C:\Users\Troy3\Documents\Projects\ArrayPractice\ArrayFile\bin\Debug\net9.0\ArrayFile.dll
+C:\Users\Troy3\Documents\Projects\ArrayPractice\ArrayFile\bin\Debug\net9.0\ArrayFile.pdb
+C:\Users\Troy3\Documents\Projects\ArrayPractice\ArrayFile\obj\Debug\net9.0\ArrayFile.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Troy3\Documents\Projects\ArrayPractice\ArrayFile\obj\Debug\net9.0\ArrayFile.AssemblyInfoInputs.cache
+C:\Users\Troy3\Documents\Projects\ArrayPractice\ArrayFile\obj\Debug\net9.0\ArrayFile.AssemblyInfo.cs
+C:\Users\Troy3\Documents\Projects\ArrayPractice\ArrayFile\obj\Debug\net9.0\ArrayFile.csproj.CoreCompileInputs.cache
+C:\Users\Troy3\Documents\Projects\ArrayPractice\ArrayFile\obj\Debug\net9.0\ArrayFile.dll
+C:\Users\Troy3\Documents\Projects\ArrayPractice\ArrayFile\obj\Debug\net9.0\refint\ArrayFile.dll
+C:\Users\Troy3\Documents\Projects\ArrayPractice\ArrayFile\obj\Debug\net9.0\ArrayFile.pdb
+C:\Users\Troy3\Documents\Projects\ArrayPractice\ArrayFile\obj\Debug\net9.0\ArrayFile.genruntimeconfig.cache
+C:\Users\Troy3\Documents\Projects\ArrayPractice\ArrayFile\obj\Debug\net9.0\ref\ArrayFile.dll
